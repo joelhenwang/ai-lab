@@ -787,6 +787,8 @@ retrieve → grade context → if bad: rewrite query → retrieve again → answ
 
 ### Phase 1 — Skeleton CLI
 
+**Detailed plan:** [`lfm-kg-rag-phase-1-plan.md`](./lfm-kg-rag-phase-1-plan.md)
+
 Deliverables:
 
 - `raglab ask "..." --backend vector|graph|hybrid` (graph/hybrid can stub)
