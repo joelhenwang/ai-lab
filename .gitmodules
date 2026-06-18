@@ -1,0 +1,10 @@
+[submodule "auto-llm-researcher"]
+	path = auto-llm-researcher
+	url = https://github.com/joelhenwang/llm-ideas-researcher
+[submodule "auto-llm-innovator"]
+	path = auto-llm-innovator
+	url = https://github.com/joelhenwang/llm-innovation-builder
+[submodule "deer-flow"]
+	path = deer-flow
+	url = https://github.com/joelhenwang/deer-flow
+	branch = joel-ai-lab
